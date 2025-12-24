@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Mini App</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            padding: 20px;
+            text-align: center;
+        }
+        button {
+            padding: 12px 20px;
+            font-size: 16px;
+            border: none;
+            background: #2aabee;
+            color: white;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Hello Telegram 👋</h1>
+<p>This is my first Mini App</p>
+
+<button onclick="showUser()">Show My Telegram Name</button>
+
+<script>
+    const tg = window.Telegram.WebApp;
+    tg.ready();
+
+    function showUser() {
+        alert("Hello " + tg.initDataUnsafe.user.first_name);
+    }
+</script>
+
+</body>
+</html>
